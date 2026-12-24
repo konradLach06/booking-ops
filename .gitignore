@@ -1,0 +1,17 @@
+# Środowiska i sekrety
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend / Node
+node_modules/
+dist/
+
+# Systemowe i IDE
+.DS_Store
+.vscode/
